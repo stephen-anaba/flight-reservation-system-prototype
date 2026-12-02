@@ -1,5 +1,15 @@
 # Flight Reservation System (C++ + Crow Prototype)
 
+<!-- yuna:badges (written by `yuna init`; set badges: false in .yuna/config.yml to remove) -->
+[![Yuna: CI/CD pipeline](https://github.com/stephen-anaba/flight-reservation-system-prototype/actions/workflows/yuna-cicd.yml/badge.svg?branch=main)](https://github.com/stephen-anaba/flight-reservation-system-prototype/actions/workflows/yuna-cicd.yml?query=branch%3Amain)
+[![Yuna: Running app (DAST)](https://github.com/stephen-anaba/flight-reservation-system-prototype/actions/workflows/yuna-dast.yml/badge.svg)](https://github.com/stephen-anaba/flight-reservation-system-prototype/actions/workflows/yuna-dast.yml)
+[![Yuna: Website hardening](https://github.com/stephen-anaba/flight-reservation-system-prototype/actions/workflows/yuna-frontend.yml/badge.svg)](https://github.com/stephen-anaba/flight-reservation-system-prototype/actions/workflows/yuna-frontend.yml)
+[![Yuna: Code scan (SAST)](https://github.com/stephen-anaba/flight-reservation-system-prototype/actions/workflows/yuna-sast.yml/badge.svg?branch=main)](https://github.com/stephen-anaba/flight-reservation-system-prototype/actions/workflows/yuna-sast.yml?query=branch%3Amain)
+[![Yuna: Dependencies (SCA) + Licenses](https://github.com/stephen-anaba/flight-reservation-system-prototype/actions/workflows/yuna-sca.yml/badge.svg?branch=main)](https://github.com/stephen-anaba/flight-reservation-system-prototype/actions/workflows/yuna-sca.yml?query=branch%3Amain)
+[![Yuna: Secrets](https://github.com/stephen-anaba/flight-reservation-system-prototype/actions/workflows/yuna-secrets.yml/badge.svg?branch=main)](https://github.com/stephen-anaba/flight-reservation-system-prototype/actions/workflows/yuna-secrets.yml?query=branch%3Amain)
+[![Yuna: Threat model](https://github.com/stephen-anaba/flight-reservation-system-prototype/actions/workflows/yuna-threat-model.yml/badge.svg?branch=main)](https://github.com/stephen-anaba/flight-reservation-system-prototype/actions/workflows/yuna-threat-model.yml?query=branch%3Amain)
+<!-- /yuna:badges -->
+
 ## Overview
 
 This project is a modular Flight Reservation System prototype implemented in C++ using the Crow HTTP framework.
